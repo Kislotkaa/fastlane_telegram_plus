@@ -1,18 +1,20 @@
-# telegram plugin
+# telegram_plus plugin
 
-[![fastlane Plugin Badge](https://rawcdn.githack.com/fastlane/fastlane/master/fastlane/assets/plugin-badge.svg)](https://rubygems.org/gems/fastlane-plugin-telegram)
+[![fastlane Plugin Badge](https://rawcdn.githack.com/fastlane/fastlane/master/fastlane/assets/plugin-badge.svg)](https://rubygems.org/gems/fastlane-plugin-telegram_plus)
 
 ## Getting Started
 
-This project is a [_fastlane_](https://github.com/fastlane/fastlane) plugin. To get started with `fastlane-plugin-telegram`, add it to your project by running:
+This project is a [_fastlane_](https://github.com/fastlane/fastlane) plugin. To get started with `fastlane-plugin-telegram_plus`, add it to your project by running:
 
 ```bash
-fastlane add_plugin telegram
+fastlane add_plugin telegram_plus
 ```
 
-## About telegram
+The action name remains `telegram`.
 
-Allows post messages to telegram channel
+## About telegram_plus
+
+Allows posting messages and documents to Telegram chats from fastlane.
 
 ```ruby
 telegram(
@@ -20,7 +22,8 @@ telegram(
   chat_id: ENV['TG_CHAT_ID'], # https://stackoverflow.com/questions/33858927/how-to-obtain-the-chat-id-of-a-private-telegram-channel
   text: "Hello world, Telegram!", # Required
   file: "file.pdf", # Optional. Please note, Bots can currently send files of any type of up to 50 MB in size.
-  mime_type: "application/pdf" # Required if file exist
+  mime_type: "application/pdf", # Required if file exists
+  message_thread_id: 42 # Optional. Telegram forum topic/thread id
 )
 ```
 

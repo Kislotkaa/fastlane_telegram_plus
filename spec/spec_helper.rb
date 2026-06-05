@@ -10,6 +10,6 @@ module SpecHelper
 end
 
 require 'fastlane' # to import the Action super class
-require 'fastlane/plugin/telegram' # import the actual plugin
+require 'fastlane/plugin/telegram_plus'
 
-Fastlane.load_actions # load other actions (in case your plugin calls other actions or shared values)
+Fastlane.load_actions
